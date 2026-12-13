@@ -39,7 +39,7 @@ python3 source/build_register.py source/police_uk_forces.json data/register.csv
 
 ## Licence
 
-Open Government Licence v3.0 — see [LICENSE](LICENSE).
+The compiled dataset is released under **CC BY 4.0** (see [LICENSE](LICENSE)); the underlying ONS / public-register sources are Crown copyright under the Open Government Licence v3.0, which is attribution-only and compatible with CC BY 4.0. Contains public sector information licensed under the Open Government Licence v3.0. Please cite as in `CITATION.cff`.
 
 ## Roadmap
 
